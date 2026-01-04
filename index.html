@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorting Algorithm Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>Sorting Algorithm Visualizer</h1>
+    <p class="subtitle">Bubble • Selection • Insertion</p>
+
+    <div class="controls">
+        <input type="text" id="arrayInput"
+               placeholder="Enter numbers (e.g. 5 3 8 1)">
+        <button onclick="useUserArray()">Use Array</button>
+        <button onclick="generateArray()">Generate Random</button>
+    </div>
+
+    <div class="controls">
+        <select id="algorithm">
+            <option value="bubble">Bubble Sort</option>
+            <option value="selection">Selection Sort</option>
+            <option value="insertion">Insertion Sort</option>
+        </select>
+
+        <label>
+            Speed
+            <input type="range" min="50" max="1000" value="300" id="speed">
+        </label>
+
+        <button class="start" onclick="startSort()">Start Sorting</button>
+    </div>
+
+    <div id="array" class="array-container"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
